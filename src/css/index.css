@@ -14,7 +14,7 @@
 
 .inner-container {
     width: 90%;
-    height: 80%;
+    height: 100%;
 }
 
 header, section, footer, main {
@@ -75,4 +75,28 @@ small {
 
 nav ul li {
   color: inherit;
+}
+
+
+
+@layer base {
+  .clip-hero {
+  clip-path: ellipse(180% 100% at 50% 0%);
+}
+
+.clip-hero-sm {
+  clip-path: ellipse(160% 100% at 50% 0%);
+}
+
+.clip-hero-md {
+  clip-path: ellipse(140% 100% at 50% 0%);
+}
+
+.clip-hero-lg {
+  clip-path: ellipse(120% 100% at 50% 0%);
+}
+
+.clip-hero-xl {
+  clip-path: ellipse(100% 100% at 50% 0%);
+}
 }

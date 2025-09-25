@@ -5,7 +5,7 @@ import logo from '../../assets/images/white-logo.png';
 const GuestHeader = () => {
   return (
     <header className='h-[90px]'>
-      <div className='inner-container flex items-center justify-between'>
+      <div className='w-full flex items-center justify-between'>
         <div className='h-[50px]'>
           <img src={logo} alt='' />
         </div>
