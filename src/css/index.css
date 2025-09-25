@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+.outer-container {
+    max-width: 1920px;
+    margin: 0 auto;
+    font-size: clamp(14px, 4vw, 18px);
+}
+
+.inner-container {
+    width: 90%;
+    height: 80%;
+}
+
+header, section, footer, main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+    height: 100%;
+    width: auto;
+}
+
+h1 {
+  font-size: clamp(1.875rem, 4vw, 3.5rem);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3vw, 2.7rem);
+}
+
+h3 {
+  font-size: clamp(1.25rem, 2vw, 2rem);
+}
+
+h4 {
+  font-size: clamp(1.125rem, 1.8vw, 1.7rem);
+}
+
+h5 {
+  font-size: clamp(1rem, 1.5vw, 1.3rem);
+  font-weight: 600; /* semibold */
+}
+
+h6 {
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  font-weight: 600; /* semibold */
+}
+
+p,
+li,
+button,
+div,
+span,
+article,
+section {
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  line-height: 1.375; /* "leading-snug" = ~1.375 */
+  color: #4b4b4b;
+}
+
+small {
+  font-size: clamp(0.875rem, 1.75vw, 1rem);
+  line-height: 1.375; /* snug */
+  color: #4b4b4b;
+}
+
+nav ul li {
+  color: inherit;
+}
